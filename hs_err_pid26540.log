@@ -1,0 +1,197 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (mmap) failed to map 123731968 bytes for Failed to commit area from 0x000000008b800000 to 0x0000000092e00000 of length 123731968.
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   The process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (./open/src/hotspot/os/windows/os_windows.cpp:3301), pid=26540, tid=11756
+#
+# JRE version:  (11.0.28+12) (build )
+# Java VM: Java HotSpot(TM) 64-Bit Server VM (11.0.28+12-LTS-279, mixed mode, sharing, tiered, compressed oops, g1 gc, windows-amd64)
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: -agentlib:jdwp=transport=dt_socket,server=n,suspend=y,address=localhost:64948 com.inventori.app.MainClass
+
+Host: AMD Ryzen 3 7320U with Radeon Graphics         , 8 cores, 7G,  Windows 11 , 64 bit Build 26100 (10.0.26100.7309)
+Time: Fri Dec  5 13:49:38 2025 Malay Peninsula Standard Time elapsed time: 2.034846 seconds (0d 0h 0m 2s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x0000019ecdd31000):  JavaThread "Unknown thread" [_thread_in_vm, id=11756, stack(0x000000514cb00000,0x000000514cc00000)]
+
+Stack: [0x000000514cb00000,0x000000514cc00000]
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x65886a]
+V  [jvm.dll+0x79b4cf]
+V  [jvm.dll+0x79cb99]
+V  [jvm.dll+0x79d243]
+V  [jvm.dll+0x255965]
+V  [jvm.dll+0x655bb9]
+V  [jvm.dll+0x64a9b5]
+V  [jvm.dll+0x3104dd]
+V  [jvm.dll+0x310342]
+V  [jvm.dll+0x3150c6]
+V  [jvm.dll+0x3586b0]
+V  [jvm.dll+0x358122]
+V  [jvm.dll+0x2eb5d8]
+V  [jvm.dll+0x2ec6f5]
+V  [jvm.dll+0x774a07]
+V  [jvm.dll+0x77628f]
+V  [jvm.dll+0x365819]
+V  [jvm.dll+0x7590cf]
+V  [jvm.dll+0x3d7766]
+V  [jvm.dll+0x3d98d1]
+C  [jli.dll+0x52e7]
+C  [ucrtbase.dll+0x37b0]
+C  [KERNEL32.DLL+0x2e8d7]
+C  [ntdll.dll+0x8c53c]
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x0000019ecba98e70, length=0, elements={
+}
+
+Java Threads: ( => current thread )
+
+Other Threads:
+  0x0000019ecdd45800 GCTaskThread "GC Thread#0" [stack: 0x000000514cc00000,0x000000514cd00000] [id=11108]
+  0x0000019ecdd76800 ConcurrentGCThread "G1 Main Marker" [stack: 0x000000514cd00000,0x000000514ce00000] [id=24548]
+  0x0000019ecdd7d000 ConcurrentGCThread "G1 Conc#0" [stack: 0x000000514ce00000,0x000000514cf00000] [id=6900]
+
+[error occurred during error reporting (printing all threads), id 0xc0000005, EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ffae108bc97]
+
+VM state:not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread:  ([mutex/lock_event])
+[0x0000019ecdd2e510] Heap_lock - owner thread: 0x0000019ecdd31000
+
+Heap address: 0x000000008b800000, size: 1864 MB, Compressed Oops mode: Non-zero based: 0x000000008b800000
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 0
+
+GC Heap History (0 events):
+No events
+
+Deoptimization events (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+Events (0 events):
+No events
+
+
+Dynamic libraries:
+0x00007ff76b700000 - 0x00007ff76b710000 	D:\CoolYeah\Semester 3\Teknologi Basis Data\Tools\JDK\bin\java.exe
+0x00007ffb5aa00000 - 0x00007ffb5ac67000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007ffb598c0000 - 0x00007ffb59989000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007ffb58190000 - 0x00007ffb5857f000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007ffb58590000 - 0x00007ffb586db000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007ffb4ea40000 - 0x00007ffb4ea59000 	D:\CoolYeah\Semester 3\Teknologi Basis Data\Tools\JDK\bin\jli.dll
+0x00007ffb4ea20000 - 0x00007ffb4ea3b000 	D:\CoolYeah\Semester 3\Teknologi Basis Data\Tools\JDK\bin\VCRUNTIME140.dll
+0x00007ffb58850000 - 0x00007ffb58904000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007ffb587a0000 - 0x00007ffb58849000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007ffb59c60000 - 0x00007ffb59d06000 	C:\WINDOWS\System32\sechost.dll
+0x00007ffb58930000 - 0x00007ffb58a48000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007ffb59a90000 - 0x00007ffb59c55000 	C:\WINDOWS\System32\USER32.dll
+0x00007ffb57b50000 - 0x00007ffb57b77000 	C:\WINDOWS\System32\win32u.dll
+0x00007ffb48630000 - 0x00007ffb488c3000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.7309_none_3e05feeae336a044\COMCTL32.dll
+0x00007ffb59180000 - 0x00007ffb591ab000 	C:\WINDOWS\System32\GDI32.dll
+0x00007ffb58060000 - 0x00007ffb5818c000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007ffb57fb0000 - 0x00007ffb58053000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007ffb4acf0000 - 0x00007ffb4acfb000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007ffb59030000 - 0x00007ffb59061000 	C:\WINDOWS\System32\IMM32.DLL
+0x00007ffb4ea10000 - 0x00007ffb4ea1c000 	D:\CoolYeah\Semester 3\Teknologi Basis Data\Tools\JDK\bin\vcruntime140_1.dll
+0x00007ffb336b0000 - 0x00007ffb3373e000 	D:\CoolYeah\Semester 3\Teknologi Basis Data\Tools\JDK\bin\msvcp140.dll
+0x00007ffae0d90000 - 0x00007ffae18f3000 	D:\CoolYeah\Semester 3\Teknologi Basis Data\Tools\JDK\bin\server\jvm.dll
+0x00007ffb58dd0000 - 0x00007ffb58dd8000 	C:\WINDOWS\System32\PSAPI.DLL
+0x00007ffb44090000 - 0x00007ffb4409a000 	C:\WINDOWS\SYSTEM32\WSOCK32.dll
+0x00007ffb484e0000 - 0x00007ffb48515000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007ffb58a50000 - 0x00007ffb58ac4000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007ffb56900000 - 0x00007ffb5691b000 	C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+0x00007ffb4c3f0000 - 0x00007ffb4c400000 	D:\CoolYeah\Semester 3\Teknologi Basis Data\Tools\JDK\bin\verify.dll
+0x00007ffb554f0000 - 0x00007ffb55732000 	C:\WINDOWS\SYSTEM32\DBGHELP.DLL
+0x00007ffb5a630000 - 0x00007ffb5a9b6000 	C:\WINDOWS\System32\combase.dll
+0x00007ffb591b0000 - 0x00007ffb59286000 	C:\WINDOWS\System32\OLEAUT32.dll
+0x00007ffb343b0000 - 0x00007ffb343ec000 	C:\WINDOWS\SYSTEM32\dbgcore.DLL
+0x00007ffb57cf0000 - 0x00007ffb57d95000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+0x00007ffb3ea60000 - 0x00007ffb3ea88000 	D:\CoolYeah\Semester 3\Teknologi Basis Data\Tools\JDK\bin\java.dll
+0x00007ffb3ea50000 - 0x00007ffb3ea5a000 	D:\CoolYeah\Semester 3\Teknologi Basis Data\Tools\JDK\bin\jimage.dll
+0x00007ffb3e960000 - 0x00007ffb3e998000 	D:\CoolYeah\Semester 3\Teknologi Basis Data\Tools\JDK\bin\jdwp.dll
+0x00007ffb35d90000 - 0x00007ffb35da7000 	D:\CoolYeah\Semester 3\Teknologi Basis Data\Tools\JDK\bin\zip.dll
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;D:\CoolYeah\Semester 3\Teknologi Basis Data\Tools\JDK\bin;C:\WINDOWS\SYSTEM32;C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.7309_none_3e05feeae336a044;D:\CoolYeah\Semester 3\Teknologi Basis Data\Tools\JDK\bin\server
+
+VM Arguments:
+jvm_args: -agentlib:jdwp=transport=dt_socket,server=n,suspend=y,address=localhost:64948 
+java_command: com.inventori.app.MainClass
+java_class_path (initial): D:\CoolYeah\Semester 3\Sistem Informasi\Proyek Akhir\target\classes;C:\Users\ASUS\.m2\repository\mysql\mysql-connector-java\8.0.30\mysql-connector-java-8.0.30.jar;C:\Users\ASUS\.m2\repository\com\google\protobuf\protobuf-java\3.19.4\protobuf-java-3.19.4.jar;C:\Users\ASUS\.m2\repository\com\formdev\flatlaf\3.4\flatlaf-3.4.jar;C:\Users\ASUS\.m2\repository\org\jfree\jfreechart\1.5.3\jfreechart-1.5.3.jar;C:\Users\ASUS\.m2\repository\org\apache\poi\poi\5.2.5\poi-5.2.5.jar;C:\Users\ASUS\.m2\repository\commons-codec\commons-codec\1.16.0\commons-codec-1.16.0.jar;C:\Users\ASUS\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\Users\ASUS\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\ASUS\.m2\repository\commons-io\commons-io\2.15.0\commons-io-2.15.0.jar;C:\Users\ASUS\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\ASUS\.m2\repository\org\apache\logging\log4j\log4j-api\2.21.1\log4j-api-2.21.1.jar;C:\Users\ASUS\.m2\repository\org\apache\poi\poi-ooxml\5.2.5\poi-ooxml-5.2.5.jar;C:\Users\ASUS\.m2\repository\org\apache\poi\poi-ooxml-lite\5.2.5\poi-ooxml-lite-5.2.5.jar;C:\Users\ASUS\.m2\repository\org\apache\xmlbeans\xmlbeans\5.2.0\xmlbeans-5.2.0.jar;C:\Users\ASUS\.m2\repository\org\apache\commons\commons-compress\1.25.0\commons-compress-1.25.0.jar;C:\Users\ASUS\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     intx CICompilerCount                          = 4                                         {product} {ergonomic}
+     uint ConcGCThreads                            = 2                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 8                                         {product} {ergonomic}
+   size_t G1HeapRegionSize                         = 1048576                                   {product} {ergonomic}
+    uintx GCDrainStackTargetSize                   = 64                                        {product} {ergonomic}
+   size_t InitialHeapSize                          = 123731968                                 {product} {ergonomic}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 1954545664                                {product} {ergonomic}
+   size_t MinHeapDeltaBytes                        = 1048576                                   {product} {ergonomic}
+    uintx NonNMethodCodeHeapSize                   = 5836300                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122910970                              {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122910970                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+     bool UseCompressedClassPointers               = true                                 {lp64_product} {ergonomic}
+     bool UseCompressedOops                        = true                                 {lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags
+ #1: stderr all=off uptime,level,tags
+
+Environment Variables:
+JAVA_HOME=C:\Program Files\Java\jdk-25
+PATH=c:\Users\ASUS\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\ASUS\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Users\ASUS\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\gradle\latest\bin;C:\Users\ASUS\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\maven\latest\bin;C:\Program Files\Java\jdk-25\bin;C:\Program Files\Apache\apache-maven-3.9.11-bin\apache-maven-3.9.11\bin;C:\app\ASUS\product\21c\dbhomeXE\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Cloudflare\Cloudflare WARP\;D:\CoolYeah\Semester 3\Teknologi Basis Data\Tools\JDK\bin;C:\Program Files\Apache\apache-maven-3.9.11-bin\apache-maven-3.9.11;C:\Users\ASUS\AppData\Local\Programs\Python\Launcher\;C:\Users\ASUS\AppData\Local\Microsoft\WindowsApps;D:\CoolYeah\Tools\Microsoft VS Code\bin;c:\Users\ASUS\.vscode\extensions\vscjava.vscode-java-debug-0.58.3\bundled\scripts\noConfigScripts
+USERNAME=ASUS
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS: Windows 11 , 64 bit Build 26100 (10.0.26100.7309)
+
+CPU:total 8 (initial active 8) (8 cores per cpu, 2 threads per core) family 23 model 160 stepping 0 microcode 0x8a00006, cmov, cx8, fxsr, mmx, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, avx, avx2, aes, clmul, mmxext, 3dnowpref, lzcnt, sse4a, ht, tsc, tscinvbit, tscinv, bmi1, bmi2, adx, sha, fma
+
+Memory: 4k page, system-wide physical 7455M (599M free)
+TotalPageFile size 29983M (AvailPageFile size 111M)
+current process WorkingSet (physical memory assigned to process): 12M, peak: 12M
+current process commit charge ("private bytes"): 60M, peak: 178M
+
+vm_info: Java HotSpot(TM) 64-Bit Server VM (11.0.28+12-LTS-279) for windows-amd64 JRE (11.0.28+12-LTS-279), built on Jun 27 2025 10:10:38 by "mach5one" with MS VC++ 17.6 (VS2022)
+
+END.
